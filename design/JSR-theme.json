@@ -1,0 +1,14 @@
+{
+  "name": "JSR Black & Green",
+  "dataColors": [
+    "#22C55E",
+    "#86EFAC",
+    "#38BDF8",
+    "#FBBF24",
+    "#A78BFA",
+    "#F87171"
+  ],
+  "background": "#101820",
+  "foreground": "#F1F5F9",
+  "tableAccent": "#22C55E"
+}
